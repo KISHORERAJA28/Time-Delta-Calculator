@@ -14,3 +14,6 @@ def solve():
         
         diff = int(abs((t1 - t2).total_seconds()))
         print(diff)
+
+if __name__ == "__main__":
+    solve()
