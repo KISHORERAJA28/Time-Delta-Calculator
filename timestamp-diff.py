@@ -5,4 +5,7 @@ def solve():
         t = int(input())
     except EOFError:
         return
+      
+    fmt = '%a %d %b %Y %H:%M:%S %z'
+    
   
