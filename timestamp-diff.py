@@ -12,4 +12,5 @@ def solve():
         t1 = datetime.strptime(input(), fmt)
         t2 = datetime.strptime(input(), fmt)
         
-     
+        diff = int(abs((t1 - t2).total_seconds()))
+        print(diff)
